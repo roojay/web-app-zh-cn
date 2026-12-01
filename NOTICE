@@ -21,3 +21,5 @@ The module is distributed under AGPL-3.0-only; see LICENSE. Third-party librarie
 retain their respective licenses. This module uses the OpenCloud Extension SDK
 and the host-provided web-pkg runtime. Module federation build output can also
 contain runtime helpers from dependencies; see their package license notices.
+
+OpenCloud Web v8.3.0 (ce856ac) locale comparison; 229 additional Simplified Chinese messages, 2026-12-01.
